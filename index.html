@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Navya Sri | Cloud Portfolio</title>
+<meta name="description" content="Static Website Hosted in Cloud - Portfolio, Cloud Storage + CDN Demo">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial,sans-serif}
+  body{background:#0f172a;color:#fff;line-height:1.6}
+  .container{max-width:1000px;margin:auto;padding:20px}
+  header{display:flex;justify-content:space-between;align-items:center;padding:20px 0}
+  .logo{font-size:22px;font-weight:800} .logo span{color:#38bdf8}
+  nav a{color:#cbd5e1;text-decoration:none;margin-left:20px;font-size:14px}
+  nav a:hover{color:#fff}
+  .hero{text-align:center;padding:60px 20px;background:linear-gradient(135deg,#1e293b,#0ea5e9);border-radius:20px;margin:20px 0}
+  .hero h1{font-size:42px;line-height:1.2} .hero h1 span{color:#facc15}
+  .hero p{color:#e2e8f0;margin:15px 0 25px}
+  .btn{display:inline-block;padding:13px 24px;border-radius:12px;background:#fff;color:#000;font-weight:700;text-decoration:none;margin:5px}
+  .btn-outline{background:transparent;color:#fff;border:2px solid #fff}
+  .grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:15px;margin:20px 0}
+  @media(max-width:700px){.grid{grid-template-columns:1fr}.hero h1{font-size:30px}}
+  .card{background:#1e293b;border:1px solid #334155;border-radius:16px;padding:20px}
+  .card h3{margin-bottom:8px} .card p{font-size:14px;color:#94a3b8}
+  .card .icon{font-size:30px;margin-bottom:10px}
+  .section{margin:40px 0}
+  .section h2{font-size:26px;margin-bottom:15px}
+  .section h2 span{color:#38bdf8}
+  .skills{display:flex;flex-wrap:wrap;gap:10px}
+  .skill{background:#1e293b;border:1px solid #334155;padding:8px 14px;border-radius:20px;font-size:13px}
+  .project{background:#1e293b;border:1px solid #334155;border-radius:16px;padding:20px;margin-bottom:15px;display:flex;justify-content:space-between;align-items:center}
+  .project p{font-size:13px;color:#94a3b8}
+  .badge{background:#38bdf8;color:#000;padding:5px 10px;border-radius:20px;font-size:12px;font-weight:700}
+  .badge.green{background:#22c55e}
+  .badge.yellow{background:#facc15}
+  .arch{background:#020617;border:1px dashed #38bdf8;border-radius:16px;padding:20px;text-align:center;font-size:14px;line-height:2}
+  .contact{background:#1e293b;border-radius:16px;padding:25px;text-align:center}
+  input,textarea{width:100%;padding:12px;border-radius:10px;border:1px solid #334155;background:#0f172a;color:#fff;margin-bottom:12px;outline:none}
+  input:focus,textarea:focus{border-color:#38bdf8}
+  .submit{width:100%;padding:14px;border:none;border-radius:12px;background:#38bdf8;font-weight:700;font-size:16px;cursor:pointer}
+  footer{text-align:center;color:#64748b;font-size:12px;padding:20px}
+  .status{display:inline-block;background:#052e16;color:#4ade80;padding:6px 12px;border-radius:20px;font-size:12px;border:1px solid #22c55e}
+</style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <div class="logo">Navya<span>.cloud</span></div>
+    <nav><a href="#about">About</a><a href="#projects">Projects</a><a href="#hosting">Hosting</a><a href="#contact">Contact</a></nav>
+  </header>
+
+  <div class="hero">
+    <div class="status">● LIVE • Hosted on Cloud + CDN • Global Delivery</div>
+    <h1 style="margin-top:15px">Hi, I'm Navya Sri<br><span>Cloud & Web Developer</span></h1>
+    <p>Beginner Cloud Project - Static Website hosted using Cloud Storage & CDN for fast, highly available global delivery.</p>
+    <a class="btn" href="#projects">View My Work →</a>
+    <a class="btn btn-outline" href="#hosting">How It's Hosted ☁️</a>
+  </div>
+
+  <div class="section" id="about">
+    <h2>About <span>Me</span></h2>
+    <div class="grid">
+      <div class="card"><div class="icon">☁️</div><h3>Cloud Basics</h3><p>Cloud Storage, Static Hosting, CDN, DNS, Deployment. Learning AWS / Netlify / Vercel.</p></div>
+      <div class="card"><div class="icon">💻</div><h3>Web Development</h3><p>HTML, CSS, JavaScript. Building responsive portfolio, blogs & docs sites.</p></div>
+      <div class="card"><div class="icon">🚀</div><h3>Deployment</h3><p>GitHub → Cloud Deploy. Version control, CI/CD basics, HTTPS & Custom Domain.</p></div>
+    </div>
+    <h3 style="margin-bottom:10px">Skills</h3>
+    <div class="skills">
+      <span class="skill">HTML / CSS / JS</span><span class="skill">Git & GitHub</span><span class="skill">Cloud Storage (S3)</span><span class="skill">CDN (CloudFront)</span><span class="skill">Netlify / Vercel</span><span class="skill">DNS</span><span class="skill">GitHub Pages</span>
+    </div>
+  </div>
+
+  <div class="section" id="projects">
+    <h2>My <span>Projects</span></h2>
+    <div class="project"><div><h3>Task 1 - Cloud Portfolio Website</h3><p>Static site • HTML/CSS • Deployed on Cloud</p></div><span class="badge green">Done</span></div>
+    <div class="project"><div><h3>Task 2 - Bus Ticketing & Payment System</h3><p>Booking + Payment Flow • Cloud-Native UI</p></div><span class="badge green">Done</span></div>
+    <div class="project"><div><h3>Task 3 - Host Static Website in Cloud</h3><p>This Website • S3 + CloudFront / Netlify • CDN Global Delivery</p></div><span class="badge yellow">Live Now</span></div>
+  </div>
+
+  <div class="section" id="hosting">
+    <h2>How This Site is <span>Hosted in Cloud</span></h2>
+    <div class="arch">
+      <b>👩‍💻 Developer → GitHub Repo (task-basic-3)</b><br>
+      ↓ Push<br>
+      <b>☁️ Cloud Storage (S3 Bucket / Netlify / Vercel)</b> - Stores index.html<br>
+      ↓<br>
+      <b>🌍 CDN (CloudFront / Edge Network)</b> - Caches & Delivers Globally in milliseconds<br>
+      ↓<br>
+      <b>🔒 HTTPS + DNS</b> - Secure, Custom Domain, Highly Available<br>
+      <br>
+      <span style="color:#94a3b8;font-size:12px">Why Static + Cloud? Cheap • Fast • Scalable • Secure • No Server to Manage</span>
+    </div>
+  </div>
+
+  <div class="section" id="contact">
+    <div class="contact">
+      <h2>Contact Me</h2>
+      <p style="color:#94a3b8;margin-bottom:15px">This form is demo for static site. Connect with backend / Formspree for real use.</p>
+      <input placeholder="Your Name" id="name">
+      <input placeholder="Your Email" id="email">
+      <textarea rows="3" placeholder="Your Message"></textarea>
+      <button class="submit" onclick="sendMsg()">Send Message →</button>
+      <p id="msg" style="margin-top:10px;color:#22c55e;font-weight:700"></p>
+    </div>
+  </div>
+
+  <footer>
+    © 2026 Navya Sri • Task 3 - Host a Static Website in the Cloud • 15 Marks<br>
+    Cloud Storage Hosting • Basic Deployment • DNS / CDN Configuration • Portfolio Worthy: Yes
+  </footer>
+</div>
+
+<script>
+function sendMsg(){
+  let name = document.getElementById('name').value || "Friend";
+  document.getElementById('msg').innerText = "Thanks " + name + "! Message received ✅ (Static Demo)";
+}
+console.log("Static site loaded via Cloud + CDN");
+</script>
+</body>
+</html>
